@@ -1,0 +1,397 @@
+:root{
+    --blue:#007bff;
+    --lblue:#d1e3ff;
+    --orange:#ff8a1d;
+    --brown: rgb(46, 44, 44);
+
+
+}
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+    max-width: 100svw;
+    min-height: 100svh;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    position: relative;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: var(--lblue);
+    flex-wrap: wrap;
+}
+
+h1{
+    color: var(--blue);
+    font-size: 25px;
+}
+
+ul{
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    flex-wrap: wrap;
+}
+
+header ul li a{
+    color: black;
+}
+
+.home{
+    color: var(--blue);
+}
+
+.first{
+    background-color: var(--lblue);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 100px;
+    flex-wrap: wrap;
+}
+
+.firstdiv{
+   width: 40%;
+}
+
+.repair{
+    font-size: 35px;
+    width: 100px;
+    color: var(--blue);
+    margin-bottom: 20px;
+    width: 40%;
+    font-weight: bold;
+}
+
+.ptwo{
+    color: var(--brown);
+}
+
+.fbut{
+    padding: 12px 40px;
+    border: 1px solid var(--orange);
+    border-radius: 2px;
+    margin-top: 30px;
+    text-transform: uppercase;
+    background-color: var(--orange);
+    color: white;
+    font-weight: bold;
+}
+
+.fbut:hover{
+    background-color: transparent;
+    color: var(--orange);
+}
+
+.second{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    box-shadow: 0px 0px 10px gray;
+    border: 1px solid white;
+    width: 350px;
+    height: 190px;
+    margin-top: -80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    flex-wrap: wrap;
+}
+
+.card p{
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-top: 10px;
+    
+
+}
+
+.card i{
+    font-size: 25px;
+}
+
+.middle{
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: white;
+}
+
+.card:hover{
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: white;
+
+}
+
+.third{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 65px;
+    flex-wrap: wrap;
+
+}
+
+.sdiv{
+   width: 35%;
+}
+
+.third img{
+    width: 35%;
+    height: 30%;
+}
+
+.about{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.aboutdescription{
+    color: var(--brown);
+    font-size: 16px;
+}
+
+.sbut{
+    border: 1px solid var(--blue);
+    color: white;
+    padding: 10px 20px;
+    margin: 20px 0px;
+    background-color: var(--blue);
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.fourth{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12%;
+    background-color: var(--lblue);
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.tdiv{
+    width: 40%;
+}
+
+.fourthfp{
+    font-size: 30px;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.fourthsp{
+    color: var(--brown);
+}
+
+.servicep{
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+}
+
+.services{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+   margin-top: 7%;
+   flex-wrap: wrap;
+}
+
+
+.cardst{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cardt{
+    box-shadow: 0px 0px 10px gray;
+    border: 1px solid white;
+    width: 350px;
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+
+}
+
+.services .sbut:hover{
+    background-color: transparent;
+    color: var(--blue);
+}
+
+.services i{
+    font-size: 35px;
+}
+
+.cardp{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.cardpt{
+    width: 80%;
+    font-size: 15px;
+    text-align: center;
+}
+
+.cardt:hover{
+    background-color: var(--orange);
+    color: white;
+    border-color: var(--orange);
+}
+
+.contactus{
+    margin: 6% 0px;
+}
+
+.contactus p{
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 30px;
+}
+
+.contact{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.input{
+    width: 100%;
+    height: 40px;
+    border: 1px solid white;
+    border-radius: 2px;
+    box-shadow: 0px 0px 5px gray;
+    padding: 10px;
+
+}
+
+.message{
+    height: 100px;
+}
+
+.contactus .sbut:hover{
+    background-color: transparent;
+    color: var(--blue);
+
+}
+
+.data{
+    width: 40%;
+    margin-top: 30px;
+}
+
+.input:focus{
+    outline: transparent;
+}
+
+::selection{
+    background-color: var(--lblue);
+    color: var(--blue);
+}
+
+header i {
+    visibility: hidden;
+}
+
+
+
+
+/* Media Query */
+
+@media (max-width:432px) {
+    .third{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    header ul{
+        display: none;
+    }
+    header i{
+        visibility: visible;
+    }
+
+    .repair{
+        width: 100%;
+        font-size: 30px;
+    }
+
+    .ptwo{
+        width: 100%;
+    }
+
+    .first img{
+        width: 100%;
+    }
+    .fourth img{
+        width: 100%;
+    }
+    .firstdiv , .sdiv , .tdiv{
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .sdiv{
+        text-align: center;
+    }
+
+    .third img{
+        width: 70%;
+    }
+    .contactus iframe{
+        width: 80%;
+        height: 200px;
+    }
+}
